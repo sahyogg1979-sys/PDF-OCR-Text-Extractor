@@ -1,0 +1,5 @@
+{
+  "name": "PDF OCR Text Extractor",
+  "description": "An intelligent tool to extract text from PDF files using advanced OCR. It supports English and various Indian languages, allowing you to download the content in multiple formats.",
+  "requestFramePermissions": []
+}
